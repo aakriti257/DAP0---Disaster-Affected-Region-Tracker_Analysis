@@ -1,0 +1,102 @@
+id,disaster_type,country,region,start_date,end_date,deaths,injuries,displaced,total_affected,economic_loss,relief_measures
+1,Earthquake,Nepal,Asia,2015-04-25,2015-05-12,9000,22000,280000,311000,1000000000,International aid and rescue
+2,Flood,India,Asia,2020-07-01,2020-07-10,150,300,50000,50450,50000000,Government relief fund
+3,Cyclone,Bangladesh,Asia,2019-05-03,2019-05-05,34,200,200000,200234,120000000,Evacuation and supplies
+4,Wildfire,Australia,Oceania,2019-12-01,2020-01-31,33,400,6000,6433,250000000,Firefighting and recovery
+5,Storm,USA,North America,2018-09-10,2018-09-15,45,150,20000,20195,75000000,Federal assistance
+6,Landslide,India,Asia,2017-06-15,2017-06-16,50,100,1000,1150,2000000,Local rescue operations
+7,Volcano,Indonesia,Asia,2018-12-22,2018-12-23,426,1000,40000,41426,300000000,Emergency aid
+8,Drought,Somalia,Africa,2019-01-01,2019-06-30,20,50,500000,500070,10000000,Food and water aid
+9,Heatwave,France,Europe,2003-08-01,2003-08-20,15000,0,0,15000,0,Public health measures
+10,Tsunami,Japan,Asia,2011-03-11,2011-03-11,15894,6000,400000,421894,360000000000,Massive international relief
+11,Flood,China,Asia,2020-06-15,2020-07-15,150,200,100000,100350,200000000,Relief fund distribution
+12,Earthquake,Chile,South America,2010-02-27,2010-02-27,525,12000,220000,232525,30000000000,Global assistance
+13,Cyclone,Yemen,Asia,2015-11-03,2015-11-05,26,100,5000,5126,25000000,Rescue teams
+14,Wildfire,USA,North America,2020-08-15,2020-09-15,36,500,8000,8536,150000000,Fire rescue and shelter
+15,Storm,Philippines,Asia,2013-11-08,2013-11-09,6300,28000,400000,434300,2000000000,Typhoon Haiyan relief
+16,Landslide,Colombia,South America,2017-04-01,2017-04-02,254,400,1000,1654,15000000,Army mobilized
+17,Volcano,Hawaii,USA,2018-05-03,2018-08-15,0,24,2000,2024,80000000,Lava flow control
+18,Drought,Brazil,South America,2014-01-01,2014-12-31,12,5,150000,150017,10000000,Water supply and planning
+19,Heatwave,India,Asia,2015-05-01,2015-06-01,2500,200,0,2700,0,Medical camps
+20,Tsunami,Indonesia,Asia,2004-12-26,2004-12-26,167000,125000,500000,792000,14000000000,Worldwide aid
+21,Tornado,USA,North America,2020-05-12,2020-05-13,15,70,300,385,4000000,Government aid
+22,Drought,Kenya,Africa,2019-08-01,2019-11-30,8,20,1200,1228,800000,Food supply
+23,Flood,Bangladesh,Asia,2018-07-05,2018-07-20,40,200,3000,3240,6000000,NGO support
+24,Earthquake,Turkey,Europe,2017-12-25,2017-12-25,75,500,1000,1575,90000000,International aid
+25,Cyclone,Mozambique,Africa,2019-03-14,2019-03-16,120,600,5000,5720,12000000,Military assistance
+26,Wildfire,Greece,Europe,2021-07-22,2021-07-29,85,400,2000,2485,15000000,Evacuation + UN aid
+27,Landslide,Nepal,Asia,2020-06-15,2020-06-16,30,60,800,890,300000,Local rescue
+28,Volcano,Italy,Europe,2016-10-10,2016-10-12,12,45,500,557,5000000,Disaster team mobilized
+29,Storm,UK,Europe,2021-11-03,2021-11-05,5,35,400,440,1500000,Emergency declaration
+30,Heatwave,Spain,Europe,2022-06-20,2022-07-01,50,20,0,70,100000,Public health outreach
+31,Flood,USA,North America,2019-04-10,2019-04-14,9,45,250,304,1800000,Federal emergency
+32,Earthquake,Philippines,Asia,2020-01-25,2020-01-25,20,150,800,970,9000000,Red Cross deployment
+33,Cyclone,India,Asia,2018-10-11,2018-10-14,100,400,6000,6500,22000000,NDMA response
+34,Drought,Ethiopia,Africa,2017-03-01,2017-06-30,10,15,2500,2525,500000,Water trucks
+35,Wildfire,Australia,Oceania,2020-12-01,2020-12-15,90,600,1500,2190,30000000,State emergency
+36,Storm,France,Europe,2021-09-14,2021-09-15,6,40,300,346,1200000,Local response
+37,Tornado,Mexico,North America,2019-04-28,2019-04-28,4,20,200,224,700000,Quick response unit
+38,Landslide,Brazil,South America,2021-02-11,2021-02-11,35,80,1200,1315,4000000,Civil defense
+39,Volcano,Indonesia,Asia,2016-08-10,2016-08-12,60,300,3000,3360,25000000,UN disaster fund
+40,Heatwave,Pakistan,Asia,2021-05-15,2021-05-20,65,30,0,95,90000,Medical awareness drive
+41,Flood,Nigeria,Africa,2018-09-01,2018-09-30,200,500,100000,100700,20000000,Emergency shelters
+42,Cyclone,Vanuatu,Oceania,2015-03-13,2015-03-14,16,50,5000,5066,450000000,UN assistance
+43,Wildfire,Portugal,Europe,2017-06-17,2017-06-24,66,250,400,716,10000000,Fire response units
+44,Storm,Myanmar,Asia,2008-05-02,2008-05-03,138000,50000,200000,388000,100000000,Foreign aid
+45,Landslide,Nepal,Asia,2014-08-02,2014-08-02,156,100,500,756,2000000,Army & police rescue
+46,Volcano,Ecuador,South America,2006-08-16,2006-08-17,7,60,3000,3067,5000000,Evacuation zones
+47,Drought,Mexico,North America,2011-01-01,2011-12-31,0,0,400000,400000,15000000,Agricultural subsidies
+48,Heatwave,Pakistan,Asia,2015-06-20,2015-06-27,1200,300,0,1500,0,Medical camps and water
+49,Tsunami,Solomon Islands,Oceania,2007-04-02,2007-04-02,52,60,5000,5112,3000000,Emergency teams
+50,Earthquake,Haiti,North America,2010-01-12,2010-01-12,230000,300000,1500000,2030000,8000000000,Massive global aid
+51,Flood,South Sudan,Africa,2020-08-01,2020-09-15,100,300,60000,60400,10000000,UNICEF aid
+52,Cyclone,India,Asia,2021-05-14,2021-05-17,150,300,100000,100450,120000000,Evacuation and food
+53,Wildfire,California,USA,2018-11-08,2018-11-25,85,200,50000,50285,16000000000,FEMA and state relief
+54,Storm,Fiji,Oceania,2016-02-20,2016-02-21,44,126,35000,35170,470000000,Foreign and local aid
+55,Landslide,Uganda,Africa,2010-03-01,2010-03-01,350,80,1000,1430,1000000,Disaster response team
+56,Volcano,Philippines,Asia,2020-01-12,2020-01-22,39,50,10000,10089,5000000,Rescue and evacuation
+57,Drought,Zimbabwe,Africa,2019-01-01,2019-12-31,0,0,300000,300000,8000000,Food support programs
+58,Heatwave,UK,Europe,2019-07-22,2019-07-29,900,0,0,900,0,Health advisories
+59,Tsunami,Chile,South America,2010-02-27,2010-02-27,156,300,80000,80456,3000000000,Evacuation and recovery
+60,Earthquake,Turkey,Asia,2020-10-30,2020-11-01,117,1000,2000,3117,50000000,Search and rescue
+61,Flood,Brazil,South America,2020-01-01,2020-01-30,70,300,40000,40370,90000000,Federal aid
+62,Cyclone,Madagascar,Africa,2018-03-03,2018-03-05,51,120,25000,25171,15000000,Rescue operations
+63,Wildfire,Australia,Oceania,2020-01-01,2020-02-29,33,500,60000,60533,3000000000,Firefighting support
+64,Storm,Germany,Europe,2007-01-18,2007-01-19,13,30,1000,1043,200000000,Emergency response
+65,Landslide,China,Asia,2017-06-24,2017-06-24,134,60,500,694,5000000,Evacuation and aid
+66,Volcano,Indonesia,Asia,2018-12-22,2018-12-23,437,1500,40000,41937,10000000,Rescue and relief
+67,Drought,Somalia,Africa,2017-01-01,2017-12-31,0,0,600000,600000,20000000,Food and water support
+68,Heatwave,France,Europe,2003-08-01,2003-08-20,15000,0,0,15000,0,Health monitoring programs
+69,Tsunami,Indonesia,Asia,2004-12-26,2004-12-26,165000,100000,500000,765000,10000000000,Global aid response
+70,Earthquake,Nepal,Asia,2015-04-25,2015-04-25,9000,22000,400000,431000,7000000000,International relief
+71,Flood,UK,Europe,2015-12-03,2015-12-12,4,80,1000,1084,7000000,Insurance and govt support
+72,Cyclone,USA,North America,2005-08-23,2005-08-31,1836,10000,1000000,1011836,125000000000,Hurricane Katrina response
+73,Wildfire,Canada,North America,2016-05-01,2016-06-01,2,90,88000,88092,9400000000,Emergency and evac support
+74,Storm,Philippines,Asia,2013-11-08,2013-11-11,6300,28000,4000000,4028300,2200000000,Typhoon Haiyan recovery
+75,Landslide,Peru,South America,2010-02-28,2010-02-28,25,30,2000,2055,400000,Military rescue
+76,Volcano,Italy,Europe,2019-12-02,2019-12-03,2,10,300,312,200000,Evacuation and monitoring
+77,Drought,Ethiopia,Africa,2015-01-01,2015-12-31,0,0,800000,800000,25000000,Water and food aid
+78,Heatwave,India,Asia,2015-05-21,2015-05-31,2500,0,0,2500,0,Health camps
+79,Tsunami,Japan,Asia,2011-03-11,2011-03-11,15894,6152,400000,421046,360000000000,Massive recovery effort
+80,Earthquake,Iran,Asia,2003-12-26,2003-12-26,26000,30000,75000,131000,1500000000,International aid
+81,Flood,Nigeria,Africa,2012-07-01,2012-10-31,363,3000,2100000,2103363,17000000,Evacuation and food aid
+82,Cyclone,Bangladesh,Asia,2007-11-15,2007-11-16,4234,20000,1000000,1024234,450000000,International support
+83,Wildfire,Greece,Europe,2007-08-23,2007-08-30,84,70,15000,15154,150000000,Fire containment
+84,Storm,USA,North America,2012-10-22,2012-11-02,233,2000,38000,40233,65000000000,Hurricane Sandy relief
+85,Landslide,Colombia,South America,2017-04-01,2017-04-01,254,200,1000,1454,5000000,Emergency rescue
+86,Volcano,Chile,South America,2015-04-22,2015-04-23,0,0,6500,6500,30000000,Evacuation
+87,Drought,Kenya,Africa,2011-01-01,2011-12-31,0,0,3000000,3000000,40000000,Food and water aid
+88,Heatwave,Pakistan,Asia,2015-06-20,2015-06-27,2000,0,0,2000,0,Health response units
+89,Tsunami,Russia,Asia,2006-11-15,2006-11-15,0,20,200,220,1000000,Minor response
+90,Earthquake,Mexico,North America,2017-09-19,2017-09-19,370,6000,20000,26370,2000000000,National and international relief
+91,Flood,India,Asia,2018-08-01,2018-08-31,483,14000,1400000,1414483,5100000000,State and central aid
+92,Cyclone,Myanmar,Asia,2008-05-02,2008-05-03,138366,55000,2400000,2593366,1000000000,Global humanitarian effort
+93,Wildfire,Portugal,Europe,2017-06-17,2017-06-24,66,200,5000,5266,300000000,Firefighters and aid
+94,Storm,Vietnam,Asia,2020-10-10,2020-10-13,135,350,50000,50485,10000000,Storm relief operations
+95,Landslide,Japan,Asia,2014-08-20,2014-08-20,74,70,1000,1144,2500000,Rescue operations
+96,Volcano,Iceland,Europe,2010-04-14,2010-05-23,0,0,800,800,0,Evacuation and air travel disruption
+97,Drought,Australia,Oceania,2019-01-01,2019-12-31,0,0,250000,250000,100000000,Government subsidies
+98,Heatwave,USA,North America,1980-07-01,1980-08-31,1700,0,0,1700,20000000000,Heat emergency plan
+99,Tsunami,Chile,South America,2010-02-27,2010-02-27,525,12000,220000,232525,3000000000,National response
+100,Earthquake,Turkey,Europe,2020-10-30,2020-10-30,117,1034,5000,6143,100000000,Search and rescue
+
